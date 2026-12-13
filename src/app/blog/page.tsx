@@ -6,8 +6,8 @@ import { getPosts } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Resources & Blog — AI Automation Insights",
-  description: "Articles and guides from uFirst.Ai on AI automation, RAG and knowledge retrieval, workflow automation and implementing AI in your business.",
+  title: "AI Automation Blog: Guides & Insights",
+  description: "Practical guides on AI receptionists, chatbots, RAG and workflow automation for small and mid-sized businesses.",
   path: "/blog",
 });
 
