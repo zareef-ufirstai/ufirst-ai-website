@@ -5,11 +5,15 @@ import type { SiteSettings } from "@/types/content";
  * Contact details are PLACEHOLDERS — replace with the real values.
  */
 export const siteSettings: SiteSettings = {
-  name: "uFirst.Ai",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.ufirst.ai",
+  name: "uFirst AI",
+  // The live domain. Canonical tags, the sitemap, robots.txt and Open Graph
+  // links are all built from this, so it must be a domain that actually loads.
+  // (Previously "https://www.ufirst.ai", which does not resolve, so Google
+  // was being told every page lived on a dead domain.)
+  url: "https://ufirstai.com",
   tagline: "Reusable AI technology. Tailored systems for individual businesses.",
   description:
-    "uFirst.Ai is an AI-powered business automation platform. One technology foundation, configured into tailored AI systems for individual businesses.",
+    "uFirst AI is an AI-powered business automation platform. One technology foundation, configured into tailored AI systems for individual businesses.",
   navigation: [
     { label: "Home", href: "/" },
     { label: "About Us", href: "/about" },
@@ -32,14 +36,14 @@ export const siteSettings: SiteSettings = {
   // appears automatically; entries without an href stay hidden (no dead links).
   social: [
     { platform: "LinkedIn", href: undefined },
-    { platform: "Facebook", href: undefined },
-    { platform: "Instagram", href: undefined },
+    { platform: "Facebook", href: "https://www.facebook.com/profile.php?id=61595005135880" },
+    { platform: "Instagram", href: "https://www.instagram.com/ufirst.ai.uk/" },
     { platform: "X", href: undefined },
     { platform: "YouTube", href: undefined },
   ],
   seo: {
-    title: "uFirst AI — Build Smarter. Automate Faster. Scale with AI.",
+    title: "AI Receptionist & AI Automation Agency | uFirst AI",
     description:
-      "uFirst AI delivers intelligent AI Agents, Automation and Custom AI Solutions that transform business operations, customer experience and growth.",
+      "Custom AI receptionists, chatbots and automations that answer every call and enquiry 24/7. Built for UK and US businesses. Book a free consultation.",
   },
 };

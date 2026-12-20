@@ -52,6 +52,10 @@ export const services: Service[] = [
     slug: "ai-receptionist-lead-intake",
     number: "01",
     name: "AI Receptionist & Lead Intake",
+    seo: {
+      title: "AI Receptionist for Small Businesses",
+      description: "A custom AI receptionist that answers enquiries 24/7, captures lead details and routes them to your team or CRM. Book a demo.",
+    },
     summary: "Initial enquiries, lead information and routing.",
     description:
       "The AI Receptionist handles the first conversation with a prospect or customer. It gathers the details your business needs, captures them as lead information and routes each enquiry to the right person or workflow.",
@@ -74,6 +78,10 @@ export const services: Service[] = [
     slug: "ai-customer-support-rag-helpdesk",
     number: "02",
     name: "AI Customer Support / RAG Helpdesk",
+    seo: {
+      title: "AI Customer Support Helpdesk",
+      description: "An AI helpdesk that answers customers from your own policies, FAQs and pricing, and hands tricky questions to your team.",
+    },
     summary: "Answers grounded in business information.",
     description:
       "A helpdesk that answers customer questions from your own information — policies, FAQs, manuals and pricing — rather than from generic knowledge. It uses the shared RAG layer, so answers stay tied to what your business actually says.",
@@ -96,6 +104,10 @@ export const services: Service[] = [
     slug: "social-media-dm-comment-agent",
     number: "03",
     name: "Social Media DM & Comment Agent",
+    seo: {
+      title: "AI Agent for Social Media DMs & Comments",
+      description: "Reply to DMs and comments instantly, spot sales opportunities in social conversations and escalate to your team when needed.",
+    },
     summary: "Questions, opportunities and escalation.",
     description:
       "An agent for the conversations that happen in your social channels. It answers common questions, recognises when a message is a business opportunity and escalates to your team when a person should take over.",
@@ -118,6 +130,10 @@ export const services: Service[] = [
     slug: "ai-email-management",
     number: "04",
     name: "AI Email Management",
+    seo: {
+      title: "AI Email Management & Auto-Replies",
+      description: "AI that sorts incoming email, drafts the right reply and prepares follow-ups, so your inbox stops slowing you down.",
+    },
     summary: "Classify, draft and follow up appropriately.",
     description:
       "Email handled with structure. Incoming messages are classified, replies are drafted for the situation and follow-ups are prepared, with people kept in the loop wherever your process requires it.",
@@ -140,6 +156,10 @@ export const services: Service[] = [
     slug: "knowledge-base-rag-agent",
     number: "05",
     name: "Knowledge Base / RAG Agent",
+    seo: {
+      title: "AI Knowledge Base Agent for Business",
+      description: "Turn your PDFs, policies, manuals and FAQs into a knowledge base your AI tools and your team can search instantly.",
+    },
     summary: "Organized knowledge accessible to AI systems.",
     description:
       "Your business information — PDFs, policies, manuals, FAQs and pricing — processed into an organized knowledge base that AI systems can search. It is the foundation the support helpdesk and website chatbot draw on.",
@@ -162,6 +182,10 @@ export const services: Service[] = [
     slug: "crm-automation-ai-follow-up",
     number: "06",
     name: "CRM Automation & AI Follow-up",
+    seo: {
+      title: "CRM Automation & AI Lead Follow-Up",
+      description: "Capture leads, keep your CRM up to date and send reminders and follow-ups automatically, so no lead goes cold.",
+    },
     summary: "Lead capture, updates, reminders and follow-ups.",
     description:
       "Keeps your CRM current and your leads moving. Lead details are captured, records are updated, and reminders and follow-ups are triggered so opportunities are not left waiting.",
@@ -184,6 +208,10 @@ export const services: Service[] = [
     slug: "ai-content-social-media-scheduler",
     number: "07",
     name: "AI Content & Social Media Scheduler",
+    seo: {
+      title: "AI Social Media Content Scheduler",
+      description: "AI prepares on-brand social posts for your audience and schedules them for publishing. Less time planning, more consistency.",
+    },
     summary: "Content prepared around brand and audience.",
     description:
       "Content prepared around your brand and your audience, then scheduled for publishing. The service works from your brand identity and communication style so what goes out sounds like your business.",
@@ -206,6 +234,10 @@ export const services: Service[] = [
     slug: "ai-call-summary-crm-integration",
     number: "08",
     name: "AI Call Summary & CRM Integration",
+    seo: {
+      title: "AI Call Summaries with CRM Integration",
+      description: "Every business call summarised automatically, with the outcome logged straight into your CRM. No more lost call notes.",
+    },
     summary: "Call workflows, summaries and CRM updates.",
     description:
       "Turns phone conversations into usable business records. Calls are summarised and the outcome flows into your CRM, so what was said on a call becomes an update rather than a memory.",
@@ -228,6 +260,10 @@ export const services: Service[] = [
     slug: "smart-invoice-document-processor",
     number: "09",
     name: "Smart Invoice & Document Processor",
+    seo: {
+      title: "AI Invoice & Document Processing",
+      description: "Turn invoices and unstructured documents into clean, structured data your systems can use. No manual data entry.",
+    },
     summary: "Unstructured documents into usable data.",
     description:
       "Documents arrive in many shapes. This service turns unstructured invoices and documents into structured, usable data that your systems and your team can work with.",
@@ -250,6 +286,10 @@ export const services: Service[] = [
     slug: "website-chatbot-human-handoff",
     number: "10",
     name: "Website Chatbot & Human Handoff",
+    seo: {
+      title: "AI Website Chatbot with Human Handoff",
+      description: "A website chatbot that answers from your business knowledge and passes the chat to a real person when it should.",
+    },
     summary: "Website conversations with human escalation.",
     description:
       "A chatbot for your website that answers from your business knowledge and hands the conversation to a person when it should. Visitors get quick answers; your team steps in where it matters.",

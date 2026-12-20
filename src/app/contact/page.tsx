@@ -11,8 +11,8 @@ import { buildMetadata } from "@/lib/seo";
 import type { ContactValue } from "@/types/content";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Contact Us — Get in Touch",
-  description: "Contact uFirst AI about AI automation for your business. Send an enquiry and tell us which services you are interested in.",
+  title: "Contact Us — Book a Free AI Consultation",
+  description: "Tell us what you want to automate and get a custom quote. Reach the uFirst AI team by email or WhatsApp.",
   path: "/contact",
 });
 

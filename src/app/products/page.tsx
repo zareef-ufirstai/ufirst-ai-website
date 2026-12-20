@@ -8,9 +8,9 @@ import { buildMetadata } from "@/lib/seo";
 import { ProductLinks } from "@/components/sections/ProductLinks";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Our Products — AI Sales & Lead Generation Agent",
+  title: "AI Sales & Lead Generation Agent",
   description:
-    "uFirst AI products: our flagship AI Sales & Lead Generation Agent finds, qualifies and engages the decision-makers that matter to your business.",
+    "An AI agent that finds, qualifies and contacts the decision makers your business needs to reach. See how it works.",
   path: "/products",
 });
 

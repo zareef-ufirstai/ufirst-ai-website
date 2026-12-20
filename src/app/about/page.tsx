@@ -8,9 +8,9 @@ import { buildMetadata } from "@/lib/seo";
 import { mission, vision } from "@/content/home";
 
 export const metadata: Metadata = buildMetadata({
-  title: "About Us",
+  title: "About Us — AI Automation Agency",
   description:
-    "uFirst.Ai is an AI-powered business automation platform. Learn about our reusable technology foundation, our delivery model and how we work with businesses.",
+    "uFirst AI builds custom AI receptionists, agents and automations for businesses in the UK, US and Bangladesh. Meet the team behind them.",
   path: "/about",
 });
 

@@ -19,9 +19,9 @@ import { getServiceCategories, getServices } from "@/lib/content";
 import { buildMetadata, faqJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Our Services — Ten Core AI Automation Services",
+  title: "AI Automation Services for Business",
   description:
-    "The uFirst.Ai service library: AI receptionist, RAG helpdesk, social media agent, email management, knowledge base, CRM automation, content scheduling, call summaries, document processing and website chatbot.",
+    "Ten AI services, from AI receptionists and chatbots to CRM automation and document processing. Choose only what your business needs.",
   path: "/services",
 });
 

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import type { ZodType } from "zod";
 import { fieldErrors } from "@/lib/validation";
+import { track } from "@/lib/analytics";
 
 type Status = "idle" | "submitting" | "success" | "error";
 
@@ -43,6 +44,8 @@ export function useFormSubmit<T>(endpoint: string, schema: ZodType<T>) {
       const json = (await res.json().catch(() => ({}))) as { ok?: boolean; message?: string; errors?: Record<string, string> };
       if (res.ok && json.ok) {
         setStatus("success");
+        // GA4 recommended lead event; form_name is "contact" or "partner".
+        track("generate_lead", { form_name: endpoint.split("/").pop() });
         form.reset();
         return;
       }

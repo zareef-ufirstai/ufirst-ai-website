@@ -8,8 +8,8 @@ import { partnerBenefits, partnershipProcess, partnershipTypes, partnerTypeOptio
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Be a Partner",
-  description: "Partner with uFirst.Ai to bring reusable, tailored AI automation to your clients. Explore partnership types, benefits and how to get started.",
+  title: "White-Label AI Agency Partner Program",
+  description: "Resell custom AI receptionists and automations under your own brand. Earn commission with the uFirst AI partner program.",
   path: "/partners",
 });
 

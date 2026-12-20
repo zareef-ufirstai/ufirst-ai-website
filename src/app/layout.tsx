@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import AnalyticsConsent from "./AnalyticsConsent";
+import { ContactClickTracker } from "@/components/analytics/ContactClickTracker";
 import "@fontsource-variable/plus-jakarta-sans";
 import "@fontsource-variable/instrument-sans";
 import "./globals.css";
@@ -48,6 +49,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <main id="main">{children}</main>
         <Footer />
         <AnalyticsConsent />
+        <ContactClickTracker />
       </body>
     </html>
   );

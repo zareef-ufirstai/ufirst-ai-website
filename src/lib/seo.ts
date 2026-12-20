@@ -58,13 +58,28 @@ export function absoluteUrl(path: string): string {
 /* ------------------------------ JSON-LD ------------------------------ */
 
 export function organizationJsonLd() {
+  const sameAs = siteSettings.social.map((s) => s.href).filter((href): href is string => Boolean(href));
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": absoluteUrl("/#organization"),
     name: siteSettings.name,
+    legalName: "uFirst AI Limited",
     url: siteSettings.url,
     description: siteSettings.description,
-    logo: absoluteUrl("/icon.svg"),
+    logo: absoluteUrl("/images/logo/ufirst-mark.png"),
+    email: siteSettings.contact.email.value,
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "sales",
+      email: siteSettings.contact.email.value,
+      ...(siteSettings.contact.whatsapp
+        ? { telephone: siteSettings.contact.whatsapp.value.replace(/\s/g, "") }
+        : {}),
+      availableLanguage: ["en", "bn"],
+    },
+    areaServed: ["GB", "US", "CA", "AU", "MY", "BD"],
+    ...(sameAs.length ? { sameAs } : {}),
   };
 }
 
@@ -75,7 +90,7 @@ export function websiteJsonLd() {
     name: siteSettings.name,
     url: siteSettings.url,
     description: siteSettings.description,
-    publisher: { "@type": "Organization", name: siteSettings.name },
+    publisher: { "@id": absoluteUrl("/#organization") },
   };
 }
 
@@ -99,8 +114,9 @@ export function serviceJsonLd(service: { name: string; description: string; slug
     name: service.name,
     description: service.description,
     url: absoluteUrl(`/services/${service.slug}`),
-    provider: { "@type": "Organization", name: siteSettings.name, url: siteSettings.url },
-    serviceType: "AI business automation",
+    provider: { "@id": absoluteUrl("/#organization") },
+    serviceType: service.name,
+    areaServed: ["GB", "US", "CA", "AU", "MY", "BD"],
   };
 }
 
@@ -133,7 +149,7 @@ export function articleJsonLd(post: {
     datePublished: post.publishedAt,
     dateModified: post.updatedAt ?? post.publishedAt,
     author: { "@type": "Person", name: post.authorName },
-    publisher: { "@type": "Organization", name: siteSettings.name, url: siteSettings.url },
+    publisher: { "@id": absoluteUrl("/#organization") },
     mainEntityOfPage: absoluteUrl(`/blog/${post.slug}`),
   };
 }
