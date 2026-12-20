@@ -36,8 +36,8 @@ export const siteSettings: SiteSettings = {
   // appears automatically; entries without an href stay hidden (no dead links).
   social: [
     { platform: "LinkedIn", href: undefined },
-    { platform: "Facebook", href: undefined },
-    { platform: "Instagram", href: undefined },
+    { platform: "Facebook", href: "https://www.facebook.com/profile.php?id=61595005135880" },
+    { platform: "Instagram", href: "https://www.instagram.com/ufirst.ai.uk/" },
     { platform: "X", href: undefined },
     { platform: "YouTube", href: undefined },
   ],
