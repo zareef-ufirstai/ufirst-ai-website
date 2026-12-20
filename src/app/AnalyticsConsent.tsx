@@ -49,7 +49,7 @@ export default function AnalyticsConsent() {
 
   useEffect(() => {
     if (choice !== "accepted" || !pathname || !["ufirstai.com", "www.ufirstai.com"].includes(window.location.hostname)) return;
-    const w = window as AnalyticsWindow;
+        const w = window as unknown as AnalyticsWindow;
     const location = window.location.origin + pathname;
     if (!started.current) {
       started.current = true;
@@ -76,7 +76,7 @@ export default function AnalyticsConsent() {
   function choose(next: Choice) {
     try { localStorage.setItem(KEY, JSON.stringify({ choice: next, expires: Date.now() + DURATION })); } catch { /* Consent remains valid only for this page. */ }
     if (next === "rejected") {
-      const w = window as AnalyticsWindow;
+      const w = window as unknown as AnalyticsWindow;
       w["ga-disable-" + ID] = true;
       removeAnalyticsCookies();
       if (started.current) { window.location.reload(); return; }
