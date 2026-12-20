@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import Script from "next/script"; // NEW: Google Tag Manager
+import AnalyticsConsent from "./AnalyticsConsent";
 import "@fontsource-variable/plus-jakarta-sans";
 import "@fontsource-variable/instrument-sans";
 import "./globals.css";
@@ -37,19 +37,6 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   return (
     <html lang="en-GB">
       <body>
-        {/* NEW: Google Tag Manager */}
-        <Script
-          id="gtm-loader"
-          strategy="afterInteractive"
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-PM7TK68K"
-        />
-        <Script id="gtm-init" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-          `}
-        </Script>
         <JsonLd data={[organizationJsonLd(), websiteJsonLd()]} />
         <a
           href="#main"
@@ -60,6 +47,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <Navbar navigation={settings.navigation} cta={settings.primaryCta} />
         <main id="main">{children}</main>
         <Footer />
+        <AnalyticsConsent />
       </body>
     </html>
   );
