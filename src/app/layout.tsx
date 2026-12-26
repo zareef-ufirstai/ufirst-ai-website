@@ -50,6 +50,15 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <Footer />
         <AnalyticsConsent />
         <ContactClickTracker />
+        <a
+          href="https://u-first-ai-chatbot-phi.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Try our AI chatbot (opens in a new tab)"
+          className="fixed bottom-5 left-5 z-40 inline-flex items-center gap-2 rounded-full bg-[#167ed6] px-5 py-3 text-sm font-semibold text-white shadow-lg transition-colors hover:bg-[#0b60ac] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#167ed6]"
+        >
+          Try our AI chatbot <span aria-hidden="true">↗</span>
+        </a>
       </body>
     </html>
   );
