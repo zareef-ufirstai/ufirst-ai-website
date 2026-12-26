@@ -7,6 +7,11 @@ const securityHeaders = [
   { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
 ];
 
+// The Maya demo page takes voice calls, so it alone may use the microphone.
+const mayaHeaders = [
+  { key: "Permissions-Policy", value: "camera=(), microphone=(self), geolocation=()" },
+];
+
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
@@ -17,7 +22,15 @@ const nextConfig: NextConfig = {
     remotePatterns: [],
   },
   async headers() {
-    return [{ source: "/(.*)", headers: securityHeaders }];
+    // Later entries win when the same header is set twice.
+    return [
+      { source: "/(.*)", headers: securityHeaders },
+      { source: "/maya", headers: mayaHeaders },
+      { source: "/maya.html", headers: mayaHeaders },
+    ];
+  },
+  async rewrites() {
+    return [{ source: "/maya", destination: "/maya.html" }];
   },
 };
 
