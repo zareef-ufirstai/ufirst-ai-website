@@ -1,0 +1,18 @@
+{
+  "name": "ufirst-ai-website",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-26",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "preview_urls": true,
+  "previews": {
+    "images": {
+      "binding": "IMAGES"
+    }
+  }
+}
