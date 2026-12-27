@@ -7,6 +7,242 @@ import type { BlogPost } from "@/types/content";
  */
 export const posts: BlogPost[] = [
   {
+    "id": "post-dental-receptionist",
+    "slug": "ai-receptionist-for-dental-practices",
+    "title": "AI receptionist for dental practices: handling missed calls and bookings",
+    "excerpt": "A practical guide for dental practice owners: where a voice AI receptionist can help, what to measure and when to hand over to a human.",
+    "category": "Healthcare AI",
+    "tags": [
+      "AI receptionist",
+      "Dentistry",
+      "Appointment booking"
+    ],
+    "authorId": "editorial",
+    "publishedAt": "2026-12-27",
+    "readingMinutes": 4,
+    "isPlaceholder": false,
+    "body": [
+      {
+        "type": "p",
+        "text": "A dental practice can miss calls while its front-desk team checks patients in, answers enquiries or handles another phone call. A voice AI receptionist can provide overflow and after-hours coverage, answer approved questions, capture caller details and support appointment requests. It is not a replacement for clinical judgement or an emergency service."
+      },
+      {
+        "type": "h2",
+        "text": "What an AI receptionist can do for a dental clinic"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Answer routine enquiries about opening hours, location, accepted payment methods and services using approved practice information.",
+          "Collect a name, callback number and reason for an appointment request.",
+          "Offer available appointment times only when connected to an appropriate scheduling system, or request a human callback.",
+          "Route urgent, complex or clinical enquiries according to practice-approved escalation rules.",
+          "Provide a call summary so the receptionist can follow up without asking the patient to repeat everything."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How to measure whether it works"
+      },
+      {
+        "type": "p",
+        "text": "Compare a baseline period with a pilot period using the same opening hours and broadly comparable demand. Record inbound calls, unanswered calls, appointment requests, confirmed appointments, after-hours enquiries, human handoffs and average call duration. Measure booking accuracy and patient feedback as well as call volume; an answered call is not necessarily a successful appointment."
+      },
+      {
+        "type": "h2",
+        "text": "Is an AI receptionist financially worthwhile?"
+      },
+      {
+        "type": "p",
+        "text": "Use the contribution from genuinely incremental attended appointments, rather than total treatment revenue. For example, if a pilot produces ten extra attended appointments with an average contribution of $40, the illustrative monthly contribution is $400 before AI costs. At a hypothetical $229 monthly service cost, the difference is $171 before any additional integration, usage or operational expenses. These figures are a scenario, not a measured customer result or quotation."
+      },
+      {
+        "type": "h2",
+        "text": "Can it integrate with existing dental software?"
+      },
+      {
+        "type": "p",
+        "text": "Integration depends on the practice management software and available interfaces. Confirm availability, booking rules and how cancellations or duplicate requests are handled before promising live scheduling. A callback workflow is a useful starting point when direct scheduling is unavailable."
+      }
+    ]
+  },
+  {
+    "id": "post-law-receptionist",
+    "slug": "ai-receptionist-for-law-firms-client-intake",
+    "title": "AI receptionist for law firms: client intake and call handling",
+    "excerpt": "How legal practices can use AI to capture new enquiries, support reception and route calls without giving legal advice.",
+    "category": "Professional Services",
+    "tags": [
+      "AI receptionist",
+      "Law firms",
+      "Client intake"
+    ],
+    "authorId": "editorial",
+    "publishedAt": "2026-12-27",
+    "readingMinutes": 4,
+    "isPlaceholder": false,
+    "body": [
+      {
+        "type": "p",
+        "text": "A prospective client may call a law firm during a consultation, court hearing or lunch break. A voice AI receptionist can capture an enquiry, explain approved administrative information and arrange a callback. It should not provide legal advice, determine whether a claim will succeed or represent that the firm has accepted instructions."
+      },
+      {
+        "type": "h2",
+        "text": "A practical intake workflow"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Identify the caller and ask which practice area or administrative team they need.",
+          "Capture contact details and a brief, non-sensitive description of the enquiry where appropriate.",
+          "Explain opening hours, consultation booking procedures and the next step using approved firm information.",
+          "Route time-sensitive matters and requests for legal advice to an appropriate human contact.",
+          "Record a structured summary in the agreed intake system, subject to the firm’s conflict-check and data-handling procedures."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What should a firm measure?"
+      },
+      {
+        "type": "p",
+        "text": "Track missed calls, qualified enquiries, booked consultations, completed consultations and time spent by staff on routine administration. Monitor false routing, duplicate records and caller complaints. Compare conversion rates before and after a pilot rather than treating every answered call as revenue."
+      },
+      {
+        "type": "h2",
+        "text": "Can an AI receptionist replace a legal assistant?"
+      },
+      {
+        "type": "p",
+        "text": "It is better treated as a first-line administrative and overflow tool. Legal professionals remain responsible for advice, client engagement, conflicts and professional judgement. The pilot should include scripted exceptions and a clear human handover process."
+      }
+    ]
+  },
+  {
+    "id": "post-chatbot-vs-voice",
+    "slug": "ai-chatbot-vs-ai-receptionist-business",
+    "title": "AI chatbot vs AI receptionist: which does your business need?",
+    "excerpt": "Understand the difference between a website AI chatbot and a voice AI receptionist, with practical examples for selecting the right solution.",
+    "category": "AI Solutions",
+    "tags": [
+      "AI chatbot",
+      "Voice AI",
+      "Customer support",
+      "RAG"
+    ],
+    "authorId": "editorial",
+    "publishedAt": "2026-12-27",
+    "readingMinutes": 4,
+    "isPlaceholder": false,
+    "body": [
+      {
+        "type": "p",
+        "text": "An AI chatbot communicates through text, typically on a website or messaging channel. An AI receptionist handles telephone conversations using speech recognition and voice generation. Both can retrieve approved business knowledge and trigger workflows, but they serve different customer channels and should be selected according to where demand occurs."
+      },
+      {
+        "type": "h2",
+        "text": "When a website AI chatbot makes sense"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Visitors need quick answers about your products, prices or services before contacting sales.",
+          "Customers need help navigating policies, documentation or common support questions.",
+          "Your team wants to capture web enquiries and route them into a CRM or callback workflow."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "When a voice AI receptionist makes sense"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Your business relies on phone enquiries, appointments or urgent callbacks.",
+          "Staff frequently answer calls while dealing with other customers.",
+          "After-hours calls create potential missed opportunities.",
+          "The business needs a consistent process for routing calls and recording intake information."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What makes the answers reliable?"
+      },
+      {
+        "type": "p",
+        "text": "Retrieval-augmented generation (RAG) gives an AI system relevant material from a configured knowledge base at the point of answering. The quality of the source documents, retrieval, instructions and escalation rules matters. A useful evaluation tests actual customer questions, unsupported requests and changes to the knowledge base rather than relying on a polished demo alone."
+      },
+      {
+        "type": "h2",
+        "text": "Can they work together?"
+      },
+      {
+        "type": "p",
+        "text": "Yes. A business can use a website chatbot for text-based discovery and a voice receptionist for calls, with separate channel-specific verification and shared approved information where appropriate. Start with the channel where missed demand is clearest and measure qualified enquiries, resolution quality and handoff rates before expanding."
+      }
+    ]
+  },
+  {
+    "id": "post-ai-automation-international",
+    "slug": "ai-automation-services-uk-usa-international-businesses",
+    "title": "AI automation services for UK, US and international businesses",
+    "excerpt": "A practical framework for selecting an AI automation partner, evaluating integrations and planning a measurable pilot across markets.",
+    "category": "Guides",
+    "tags": [
+      "AI automation agency",
+      "UK",
+      "USA",
+      "International business"
+    ],
+    "authorId": "editorial",
+    "publishedAt": "2026-12-27",
+    "readingMinutes": 4,
+    "isPlaceholder": false,
+    "body": [
+      {
+        "type": "p",
+        "text": "Businesses investing in AI automation should start with a measurable operational problem rather than a list of fashionable tools. uFirst AI works with businesses in Bangladesh and international markets to configure AI agents, workflow automation, chatbots, voice systems and system integrations around their requirements."
+      },
+      {
+        "type": "h2",
+        "text": "Which processes are suitable for automation?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Customer enquiries: routine questions, routing, thank-you messages and support triage.",
+          "Sales: lead qualification, CRM updates and follow-up preparation.",
+          "Reception: overflow calls, appointment requests and callback capture.",
+          "Operations: document extraction, repetitive data entry and approval notifications."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Choosing an AI automation agency"
+      },
+      {
+        "type": "p",
+        "text": "Ask for a demonstration on your actual workflow, the integration requirements, human review points, usage-based costs and a clear definition of success. Confirm how the provider handles maintenance, knowledge updates and failures. A useful pilot measures time saved, error rates, response times or incremental qualified opportunities against a documented baseline."
+      },
+      {
+        "type": "h2",
+        "text": "Working across different markets"
+      },
+      {
+        "type": "p",
+        "text": "Customer expectations, working hours, terminology, languages and existing systems may differ across markets. A UK business and a US business can use similar automation foundations while configuring their own opening hours, escalation routes and service rules. Scope integrations and data handling for the relevant business before rollout."
+      },
+      {
+        "type": "h2",
+        "text": "How to get started"
+      },
+      {
+        "type": "p",
+        "text": "Choose one process, collect a representative sample of enquiries or tasks, agree the permitted actions and establish baseline metrics. Run a limited pilot, review failures and customer feedback, then expand only if the results justify it."
+      }
+    ]
+  },
+  {
     id: "post-rag",
     slug: "what-is-rag-and-why-it-matters-for-business-ai",
     title: "What is RAG, and why does it matter for business AI?",
