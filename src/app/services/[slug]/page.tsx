@@ -1,15 +1,18 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, Check } from "lucide-react";
 import { PageHero } from "@/components/ui/PageHero";
 import { Section } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Button } from "@/components/ui/Button";
+import { FAQ } from "@/components/ui/FAQ";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { ServiceIcon } from "@/components/ui/ServiceIcon";
 import { ServiceCard } from "@/components/cards/ServiceCard";
 import { getRelatedServices, getServiceBySlug, getServiceCategories, getServices } from "@/lib/content";
-import { buildMetadata, serviceJsonLd } from "@/lib/seo";
+import { buildMetadata, faqJsonLd, serviceJsonLd } from "@/lib/seo";
+import { serviceDetails } from "@/content/service-details";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -37,13 +40,15 @@ export default async function ServicePage({ params }: Props) {
   if (!service) notFound();
 
   const [related, categories] = await Promise.all([getRelatedServices(service), getServiceCategories()]);
+  const detail = serviceDetails[service.id];
   const memberOf = categories.filter((c) => service.categories.includes(c.id));
 
   return (
     <>
       <JsonLd data={serviceJsonLd(service)} />
+      {detail && <JsonLd data={faqJsonLd(detail.faqs)} />}
       <PageHero
-        title={service.name}
+        title={detail?.heading ?? service.name}
         description={service.summary}
         breadcrumbs={[
           { label: "Our Services", href: "/services" },
@@ -70,6 +75,7 @@ export default async function ServicePage({ params }: Props) {
             <h2 id="overview-title" className="mt-6 font-display text-3xl font-semibold sm:text-4xl">
               What this service does
             </h2>
+            {detail && <p className="mt-5 max-w-2xl text-lg text-muted">{detail.intro}</p>}
             <p className="mt-5 max-w-2xl text-lg text-muted">{service.description}</p>
             <p className="mt-6 flex flex-wrap items-center gap-2 text-[0.95rem] text-muted">
               Part of:
@@ -112,6 +118,29 @@ export default async function ServicePage({ params }: Props) {
         </ol>
       </Section>
 
+      {detail && (
+        <Section labelledBy="uses-title">
+          <SectionHeading id="uses-title" title="Where it helps" description="Examples of how this service can be configured." />
+          <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {detail.useCases.map((u) => (
+              <li key={u.title} className="rounded-2xl border border-line bg-surface p-6">
+                <h3 className="font-display text-lg font-semibold">{u.title}</h3>
+                <p className="mt-2 text-muted">{u.text}</p>
+              </li>
+            ))}
+          </ul>
+          <h3 className="mt-14 font-display text-2xl font-semibold">What we need from you to set it up</h3>
+          <ul className="mt-5 grid gap-3.5 md:grid-cols-2">
+            {detail.requirements.map((r) => (
+              <li key={r} className="flex gap-3">
+                <Check aria-hidden className="mt-1 size-5 shrink-0 text-forest-500" />
+                {r}
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
+
       <Section tone="mist" labelledBy="config-title">
         <div className="grid gap-10 lg:grid-cols-[1fr_1fr] lg:items-center lg:gap-20">
           <SectionHeading
@@ -130,32 +159,27 @@ export default async function ServicePage({ params }: Props) {
         </div>
       </Section>
 
-      {service.slug === "ai-receptionist-lead-intake" && (
-        <Section labelledBy="receptionist-faq-title">
-          <SectionHeading id="receptionist-faq-title" title="Questions about AI receptionists" description="What business owners should know before starting a voice AI pilot." />
-          <div className="mt-8 grid gap-4 md:grid-cols-2">
-            {[
-              { question: "What is an AI voice receptionist?", answer: "A voice AI receptionist handles phone enquiries, captures relevant details and routes callers or appointment requests according to your business rules. It differs from a website chatbot, which handles text conversations." },
-              { question: "Can it answer after-hours calls?", answer: "It can be configured for after-hours and overflow coverage, with approved answers, callback capture and a defined human escalation process." },
-              { question: "Can dental practices and law firms use it?", answer: "Yes, for administrative enquiries and intake. Dental practices can capture appointment requests; law firms can route new enquiries. Clinical advice, legal advice and urgent requests require appropriate human handling." },
-              { question: "Can it integrate with appointment or CRM software?", answer: "Integration depends on the software and available interfaces. We scope booking rules, permitted actions, duplicate handling and human escalation before enabling live workflows." },
-              { question: "How do I calculate the return on investment?", answer: "Compare missed calls, qualified enquiries, attended appointments and staff workload before and after a pilot. Subtract the full service and usage costs from genuinely incremental contribution and measured time savings." },
-              { question: "How much does an AI receptionist cost?", answer: "Costs depend on call volume, call duration, integrations and the workflows required. A consultation can establish a suitable scope and usage allowance." },
-            ].map((item) => (
-              <div key={item.question} className="rounded-2xl border border-line bg-surface p-6">
-                <h3 className="font-display text-lg font-semibold">{item.question}</h3>
-                <p className="mt-2 text-muted">{item.answer}</p>
-              </div>
-            ))}
-          </div>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <Button href="/blog/ai-receptionist-for-dental-practices" variant="secondary" arrow>Dental practice guide</Button>
-            <Button href="/blog/ai-receptionist-for-law-firms-client-intake" variant="secondary" arrow>Law firm guide</Button>
-            <Button href="/blog/ai-chatbot-vs-ai-receptionist-business" variant="secondary" arrow>Chatbot vs receptionist</Button>
+      {detail && (
+        <Section labelledBy="service-faq-title">
+          <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+            <div>
+              <SectionHeading id="service-faq-title" title="Common questions" />
+              {detail.guides && (
+                <ul className="mt-8 space-y-3">
+                  {detail.guides.map((g) => (
+                    <li key={g.href}>
+                      <Link href={g.href} className="inline-flex items-center gap-2 font-medium text-accent underline-offset-4 hover:underline">
+                        {g.label} <ArrowRight aria-hidden className="size-4" />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+            <FAQ items={detail.faqs} />
           </div>
         </Section>
       )}
-
 
       {related.length > 0 && (
         <Section labelledBy="related-title">

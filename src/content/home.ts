@@ -5,12 +5,12 @@
 
 export const hero = {
   brand: "uFirst AI",
-  eyebrow: "AI-powered solutions | Global impact",
-  titleLines: ["Build Smarter.", "Automate Faster."],
-  titleHighlight: "Scale with AI.",
+  eyebrow: "Build smarter. Automate faster. Scale with AI.",
+  titleLines: ["AI Receptionists", "and Automation for"],
+  titleHighlight: "Growing Businesses.",
   description:
-    "uFirst AI delivers intelligent AI Agents, Automation and Custom AI Solutions that transform business operations, customer experience and growth.",
-  primary: { label: "Explore Our AI Solutions", href: "/services" },
+    "We build custom AI receptionists, chatbots and workflow automation for businesses in the UK, the US and worldwide. Answer more enquiries, follow up every lead and spend less time on admin.",
+  primary: { label: "See the AI Receptionist", href: "/services/ai-receptionist-lead-intake" },
   secondary: { label: "Get in Touch", href: "#contact" },
   highlights: [
     { icon: "zap", label: "Better Efficiency" },
@@ -87,14 +87,14 @@ export const whatWeBuild = {
   title: "What We Build",
   description: "Innovative AI solutions designed to solve real business challenges.",
   items: [
-    { icon: "workflow", title: "AI Automation & Workflow Engineering" },
-    { icon: "agent", title: "AI Agents & Agentic Workflows" },
-    { icon: "cloud", title: "Custom AI System Development" },
-    { icon: "chat", title: "AI Chatbots & Conversational AI" },
-    { icon: "voice", title: "Voice AI Agents" },
-    { icon: "shield", title: "AI-powered CRM/ERP Integrations" },
-    { icon: "cloudCog", title: "AI SaaS Product Development" },
-    { icon: "puzzle", title: "AI Strategy, Integration & Optimization" },
+    { icon: "workflow", title: "AI Automation & Workflow Engineering", href: "/services/crm-automation-ai-follow-up" },
+    { icon: "agent", title: "AI Agents & Agentic Workflows", href: "/products" },
+    { icon: "cloud", title: "Custom AI System Development", href: "/services" },
+    { icon: "chat", title: "AI Chatbots & Conversational AI", href: "/services/website-chatbot-human-handoff" },
+    { icon: "voice", title: "AI Receptionists & Voice AI Agents", href: "/services/ai-receptionist-lead-intake" },
+    { icon: "shield", title: "AI-powered CRM/ERP Integrations", href: "/services/ai-call-summary-crm-integration" },
+    { icon: "cloudCog", title: "AI SaaS Product Development", href: "/products" },
+    { icon: "puzzle", title: "AI Strategy, Integration & Optimization", href: "/contact" },
   ],
 } as const;
 

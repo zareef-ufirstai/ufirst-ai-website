@@ -7,7 +7,55 @@ import type { BlogPost } from "@/types/content";
  */
 export const posts: BlogPost[] = [
   {
+    id: "post-receptionist-cost",
+    relatedServiceId: "ai-receptionist",
+    seo: { title: "AI Receptionist Cost: What Affects the Price" },
+    slug: "ai-receptionist-cost-guide",
+    title: "How much does an AI receptionist cost? What affects the price",
+    excerpt: "The setup, usage and maintenance costs behind an AI receptionist, and the questions to ask before you accept a quote.",
+    category: "Guides",
+    tags: ["AI receptionist", "Pricing", "Small business"],
+    authorId: "editorial",
+    publishedAt: "2026-12-27",
+    readingMinutes: 4,
+    isPlaceholder: false,
+    body: [
+      { type: "p", text: "Two quotes for an AI receptionist can look very different and both be fair. One may cover a basic answering service with a fixed script. The other may include a custom setup connected to your calendar and CRM. To compare them, split the price into its parts." },
+      { type: "h2", text: "The three parts of the price" },
+      { type: "ul", items: [
+        "Setup: planning the call flow, preparing your business information, connecting systems and testing.",
+        "Usage: call minutes, phone numbers and the AI services that run each conversation.",
+        "Maintenance: updates to your information, fixes, monitoring and support.",
+      ] },
+      { type: "h2", text: "What makes a setup cost more" },
+      { type: "ul", items: [
+        "Live booking into a calendar or practice management system, compared with taking a message.",
+        "Several locations, departments or languages.",
+        "Different rules for new customers, existing customers and urgent calls.",
+        "Writing call details into a CRM.",
+        "Source information that is out of date or spread across many documents.",
+      ] },
+      { type: "h2", text: "Ready-made or custom built?" },
+      { type: "p", text: "A ready-made subscription can suit a business with simple calls and standard software. A custom build makes more sense when your call routing, integrations or handover rules do not fit a standard product. If a basic service covers what you need, choose that first." },
+      { type: "h2", text: "Questions to ask before you sign" },
+      { type: "ul", items: [
+        "Are call minutes and AI usage included, and what happens if we go over the allowance?",
+        "Who owns the phone number and the call data?",
+        "How are changes to our information handled, and are they charged?",
+        "What happens to a call if the system fails?",
+        "Can we run a limited pilot first?",
+        "What is the notice period?",
+      ] },
+      { type: "h2", text: "How to judge the value" },
+      { type: "p", text: "Count the calls you miss in a normal month and how many of those are new enquiries. Then use your own figures for how often an enquiry becomes a customer and what that customer contributes after costs. Compare that with the full monthly cost, including usage. If the numbers only work with optimistic guesses, begin with a smaller scope." },
+      { type: "h2", text: "Getting a quote" },
+      { type: "p", text: "A useful quote needs your approximate call volume, the systems you use, your opening hours and the three most common reasons people call. With that information a provider can price the work you need instead of a generic package." },
+    ],
+  },
+  {
     "id": "post-dental-receptionist",
+    relatedServiceId: "ai-receptionist",
+    seo: { title: "AI Receptionist for Dental Practices" },
     "slug": "ai-receptionist-for-dental-practices",
     "title": "AI receptionist for dental practices: handling missed calls and bookings",
     "excerpt": "A practical guide for dental practice owners: where a voice AI receptionist can help, what to measure and when to hand over to a human.",
@@ -68,6 +116,8 @@ export const posts: BlogPost[] = [
   },
   {
     "id": "post-law-receptionist",
+    relatedServiceId: "ai-receptionist",
+    seo: { title: "AI Receptionist for Law Firms" },
     "slug": "ai-receptionist-for-law-firms-client-intake",
     "title": "AI receptionist for law firms: client intake and call handling",
     "excerpt": "How legal practices can use AI to capture new enquiries, support reception and route calls without giving legal advice.",
@@ -120,6 +170,8 @@ export const posts: BlogPost[] = [
   },
   {
     "id": "post-chatbot-vs-voice",
+    relatedServiceId: "ai-receptionist",
+    seo: { title: "AI Chatbot vs AI Receptionist: Which Do You Need?" },
     "slug": "ai-chatbot-vs-ai-receptionist-business",
     "title": "AI chatbot vs AI receptionist: which does your business need?",
     "excerpt": "Understand the difference between a website AI chatbot and a voice AI receptionist, with practical examples for selecting the right solution.",
@@ -184,6 +236,8 @@ export const posts: BlogPost[] = [
   },
   {
     "id": "post-ai-automation-international",
+    relatedServiceId: "crm-automation",
+    seo: { title: "AI Automation Services for UK & US Businesses" },
     "slug": "ai-automation-services-uk-usa-international-businesses",
     "title": "AI automation services for UK, US and international businesses",
     "excerpt": "A practical framework for selecting an AI automation partner, evaluating integrations and planning a measurable pilot across markets.",
@@ -244,6 +298,8 @@ export const posts: BlogPost[] = [
   },
   {
     id: "post-rag",
+    relatedServiceId: "knowledge-base",
+    seo: { title: "What Is RAG? A Guide for Business AI" },
     slug: "what-is-rag-and-why-it-matters-for-business-ai",
     title: "What is RAG, and why does it matter for business AI?",
     excerpt:
@@ -289,6 +345,8 @@ export const posts: BlogPost[] = [
   },
   {
     id: "post-automation",
+    relatedServiceId: "crm-automation",
+    seo: { title: "How AI Automation Works in a Business" },
     slug: "understanding-decision-action-how-automation-connects-ai-to-real-work",
     title: "Understanding, decision, action: how automation connects AI to real work",
     excerpt:
@@ -329,6 +387,8 @@ export const posts: BlogPost[] = [
   },
   {
     id: "post-templates",
+    relatedServiceId: "website-chatbot",
+    seo: { title: "Template-Based AI Automation Explained" },
     slug: "one-platform-many-solutions-the-template-based-delivery-model",
     title: "One platform, many solutions: the template-based delivery model",
     excerpt:
@@ -368,6 +428,8 @@ export const posts: BlogPost[] = [
   },
   {
     id: "post-scoping",
+    relatedServiceId: "crm-automation",
+    seo: { title: "How to Scope an AI Automation Project" },
     slug: "scoping-an-ai-automation-project-what-to-think-about",
     title: "Scoping an AI automation project: what to think about",
     excerpt:

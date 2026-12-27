@@ -11,7 +11,7 @@ import { Media } from "@/components/ui/Media";
 import { PlaceholderTag } from "@/components/ui/PlaceholderTag";
 import { BlogCard } from "@/components/cards/BlogCard";
 import { ArticleBody } from "@/components/blog/ArticleBody";
-import { getAuthor, getPostBySlug, getPosts, getRelatedPosts } from "@/lib/content";
+import { getAuthor, getPostBySlug, getPosts, getRelatedPosts, getServices } from "@/lib/content";
 import { articleJsonLd, buildMetadata } from "@/lib/seo";
 import { formatDate, initials } from "@/lib/format";
 
@@ -43,7 +43,8 @@ export default async function ArticlePage({ params }: Props) {
   const post = await getPostBySlug(slug);
   if (!post) notFound();
 
-  const [author, related] = await Promise.all([getAuthor(post.authorId), getRelatedPosts(post)]);
+  const [author, related, services] = await Promise.all([getAuthor(post.authorId), getRelatedPosts(post), getServices()]);
+  const service = services.find((s) => s.id === post.relatedServiceId);
 
   return (
     <>
@@ -91,6 +92,17 @@ export default async function ArticlePage({ params }: Props) {
               </li>
             ))}
           </ul>
+
+          {service && (
+            <aside aria-label="Related service" className="mt-12 rounded-3xl border border-line bg-surface p-6 sm:p-8">
+              <p className="text-sm text-muted">Related service</p>
+              <p className="mt-1 font-display text-2xl font-semibold">{service.name}</p>
+              <p className="mt-2 text-muted">{service.seo?.description ?? service.summary}</p>
+              <Link href={`/services/${service.slug}`} className="mt-4 inline-block font-medium text-accent underline underline-offset-4">
+                Learn about our {service.name} service
+              </Link>
+            </aside>
+          )}
 
           <aside aria-label="About the author" className="mt-12 flex gap-5 rounded-3xl border border-line bg-surface p-6">
             <span aria-hidden className="grid size-14 shrink-0 place-items-center rounded-full bg-forest-600 font-display font-semibold text-white">

@@ -16,6 +16,17 @@ const nextConfig: NextConfig = {
     // { protocol: "https", hostname: "cdn.sanity.io" }
     remotePatterns: [],
   },
+  // One address for every page: www goes to the main domain.
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.ufirstai.com" }],
+        destination: "https://ufirstai.com/:path*",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [{ source: "/(.*)", headers: securityHeaders }];
   },

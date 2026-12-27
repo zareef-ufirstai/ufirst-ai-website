@@ -16,7 +16,7 @@ export default async function BlogPage() {
   return (
     <>
       <PageHero
-        title="Resources"
+        title="AI automation guides and resources"
         description="Articles and guides on AI automation, knowledge retrieval and putting AI to work in a real business."
         breadcrumbs={[{ label: "Resources", href: "/blog" }]}
       />

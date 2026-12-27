@@ -18,7 +18,7 @@ export function Logo({ className }: { className?: string; tone?: "dark" | "light
             First AI Limited
           </span>
         </span>
-        <span className="mt-1 text-[0.6rem] font-semibold tracking-[0.2em] whitespace-nowrap text-[#356aa4] uppercase">
+        <span className={`mt-1 text-[0.6rem] font-semibold tracking-[0.2em] whitespace-nowrap uppercase ${tone === "light" ? "text-accent" : "text-[#356aa4]"}`}>
           A Place of Excellence
         </span>
       </span>

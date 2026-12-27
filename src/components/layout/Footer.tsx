@@ -6,7 +6,14 @@ import { Logo } from "./Logo";
 import { getSiteSettings } from "@/lib/content";
 import { industries } from "@/content/home";
 
-const footerServices = ["AI Automation", "AI Agents", "Custom AI Systems", "AI SaaS", "AI Strategy & Consulting"];
+const footerServices = [
+  { label: "AI Receptionist", href: "/services/ai-receptionist-lead-intake" },
+  { label: "AI Website Chatbot", href: "/services/website-chatbot-human-handoff" },
+  { label: "AI Customer Support", href: "/services/ai-customer-support-rag-helpdesk" },
+  { label: "CRM Automation", href: "/services/crm-automation-ai-follow-up" },
+  { label: "Invoice Processing", href: "/services/smart-invoice-document-processor" },
+  { label: "All AI services", href: "/services" },
+];
 
 const linkClass = "text-muted underline-offset-4 transition-colors hover:text-fg hover:underline";
 
@@ -50,9 +57,9 @@ export async function Footer() {
             <h2 className="font-display text-base font-bold">Services</h2>
             <ul className="mt-4 space-y-2.5 text-[0.95rem]">
               {footerServices.map((s) => (
-                <li key={s}>
-                  <Link href="/services" className={linkClass}>
-                    {s}
+                <li key={s.href}>
+                  <Link href={s.href} className={linkClass}>
+                    {s.label}
                   </Link>
                 </li>
               ))}

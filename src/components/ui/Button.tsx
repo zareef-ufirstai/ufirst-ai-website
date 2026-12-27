@@ -6,8 +6,8 @@ type Variant = "primary" | "gold" | "secondary" | "ghost";
 type Size = "md" | "lg";
 
 const variants: Record<Variant, string> = {
-  primary: "bg-gold-500 text-white hover:bg-gold-600 active:bg-gold-700",
-  gold: "bg-gold-500 text-white shadow-[0_8px_24px_-10px_rgb(26_130_230/0.8)] hover:bg-gold-600 active:bg-gold-700",
+  primary: "bg-gold-600 text-white hover:bg-gold-700 active:bg-gold-700",
+  gold: "bg-gold-600 text-white shadow-[0_8px_24px_-10px_rgb(26_130_230/0.8)] hover:bg-gold-700 active:bg-gold-700",
   secondary: "border border-line text-fg hover:bg-surface-strong",
   ghost: "text-fg hover:bg-surface-strong",
 };

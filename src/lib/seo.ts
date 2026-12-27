@@ -148,7 +148,8 @@ export function articleJsonLd(post: {
     url: absoluteUrl(`/blog/${post.slug}`),
     datePublished: post.publishedAt,
     dateModified: post.updatedAt ?? post.publishedAt,
-    author: { "@type": "Person", name: post.authorName },
+    image: absoluteUrl("/opengraph-image"),
+    author: { "@type": "Organization", name: post.authorName, url: siteSettings.url },
     publisher: { "@id": absoluteUrl("/#organization") },
     mainEntityOfPage: absoluteUrl(`/blog/${post.slug}`),
   };

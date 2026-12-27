@@ -159,6 +159,8 @@ export interface BlogPost {
   publishedAt: string; // ISO date
   updatedAt?: string;
   readingMinutes: number;
+  /** Service id promoted at the end of the article. */
+  relatedServiceId?: string;
   featured?: boolean;
   coverImage?: ImageAsset;
   body: ContentBlock[];

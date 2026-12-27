@@ -15,9 +15,13 @@ export function WhatWeBuild() {
             {whatWeBuild.items.map((s) => {
               const Icon = homeIcons[s.icon];
               return (
-                <li key={s.title} className="flex flex-col rounded-2xl border border-line bg-surface p-5 transition-shadow hover:shadow-[0_14px_34px_-18px_rgb(11_37_84/0.45)]">
+                <li key={s.title} className="relative flex flex-col rounded-2xl border border-line bg-surface p-5 transition-shadow hover:shadow-[0_14px_34px_-18px_rgb(11_37_84/0.45)]">
                   <Icon aria-hidden strokeWidth={1.5} className="size-8 text-accent" />
-                  <h3 className="mt-4 font-display text-[1.02rem] leading-snug font-bold">{s.title}</h3>
+                  <h3 className="mt-4 font-display text-[1.02rem] leading-snug font-bold">
+                    <Link href={s.href} className="after:absolute after:inset-0 after:rounded-2xl hover:text-accent">
+                      {s.title}
+                    </Link>
+                  </h3>
                 </li>
               );
             })}
