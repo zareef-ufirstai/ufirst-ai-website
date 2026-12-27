@@ -5,12 +5,12 @@
 
 export const hero = {
   brand: "uFirst AI",
-  eyebrow: "Build smarter. Automate faster. Scale with AI.",
-  titleLines: ["AI Receptionists", "and Automation for"],
-  titleHighlight: "Growing Businesses.",
+  eyebrow: "AI-powered solutions | Global impact",
+  titleLines: ["Build Smarter.", "Automate Faster."],
+  titleHighlight: "Scale with AI.",
   description:
-    "We build custom AI receptionists, chatbots and workflow automation for businesses in the UK, the US and worldwide. Answer more enquiries, follow up every lead and spend less time on admin.",
-  primary: { label: "See the AI Receptionist", href: "/services/ai-receptionist-lead-intake" },
+    "uFirst AI delivers intelligent AI Agents, Automation and Custom AI Solutions that transform business operations, customer experience and growth.",
+  primary: { label: "Explore Our AI Solutions", href: "/services" },
   secondary: { label: "Get in Touch", href: "#contact" },
   highlights: [
     { icon: "zap", label: "Better Efficiency" },
