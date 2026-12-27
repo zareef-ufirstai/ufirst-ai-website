@@ -130,6 +130,33 @@ export default async function ServicePage({ params }: Props) {
         </div>
       </Section>
 
+      {service.slug === "ai-receptionist-lead-intake" && (
+        <Section labelledBy="receptionist-faq-title">
+          <SectionHeading id="receptionist-faq-title" title="Questions about AI receptionists" description="What business owners should know before starting a voice AI pilot." />
+          <div className="mt-8 grid gap-4 md:grid-cols-2">
+            {[
+              { question: "What is an AI voice receptionist?", answer: "A voice AI receptionist handles phone enquiries, captures relevant details and routes callers or appointment requests according to your business rules. It differs from a website chatbot, which handles text conversations." },
+              { question: "Can it answer after-hours calls?", answer: "It can be configured for after-hours and overflow coverage, with approved answers, callback capture and a defined human escalation process." },
+              { question: "Can dental practices and law firms use it?", answer: "Yes, for administrative enquiries and intake. Dental practices can capture appointment requests; law firms can route new enquiries. Clinical advice, legal advice and urgent requests require appropriate human handling." },
+              { question: "Can it integrate with appointment or CRM software?", answer: "Integration depends on the software and available interfaces. We scope booking rules, permitted actions, duplicate handling and human escalation before enabling live workflows." },
+              { question: "How do I calculate the return on investment?", answer: "Compare missed calls, qualified enquiries, attended appointments and staff workload before and after a pilot. Subtract the full service and usage costs from genuinely incremental contribution and measured time savings." },
+              { question: "How much does an AI receptionist cost?", answer: "Costs depend on call volume, call duration, integrations and the workflows required. A consultation can establish a suitable scope and usage allowance." },
+            ].map((item) => (
+              <div key={item.question} className="rounded-2xl border border-line bg-surface p-6">
+                <h3 className="font-display text-lg font-semibold">{item.question}</h3>
+                <p className="mt-2 text-muted">{item.answer}</p>
+              </div>
+            ))}
+          </div>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Button href="/blog/ai-receptionist-for-dental-practices" variant="secondary" arrow>Dental practice guide</Button>
+            <Button href="/blog/ai-receptionist-for-law-firms-client-intake" variant="secondary" arrow>Law firm guide</Button>
+            <Button href="/blog/ai-chatbot-vs-ai-receptionist-business" variant="secondary" arrow>Chatbot vs receptionist</Button>
+          </div>
+        </Section>
+      )}
+
+
       {related.length > 0 && (
         <Section labelledBy="related-title">
           <SectionHeading id="related-title" title="Works well with" description="Services that share a category with this one and are designed to work alongside it." />
