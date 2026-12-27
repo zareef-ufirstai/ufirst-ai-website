@@ -7,7 +7,7 @@ import { cn } from "@/lib/cn";
  * using the exact colours of the supplied logo artwork
  * (orange "u", blue gradient name, blue tagline).
  */
-export function Logo({ className }: { className?: string; tone?: "dark" | "light" }) {
+export function Logo({ className, tone }: { className?: string; tone?: "dark" | "light" }) {
   return (
     <Link href="/" aria-label="uFirst AI Limited — home" className={cn("inline-flex shrink-0 items-center gap-2.5", className)}>
       <Image src="/images/logo/ufirst-mark.png" alt="" width={191} height={191} className="size-10 shrink-0 lg:size-11" priority />
