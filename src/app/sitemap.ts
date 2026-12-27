@@ -2,7 +2,16 @@ import type { MetadataRoute } from "next";
 import { siteSettings } from "@/content/site";
 import { getPosts, getServices } from "@/lib/content";
 
-const staticRoutes = ["", "/about", "/services", "/products", "/partners", "/contact", "/blog"];
+const staticRoutes = ["", "/about", "/services", "/products", "/partners", "/contact", "/blog",
+  "/industries",
+  "/industries/ai-receptionist-for-dental-clinics",
+  "/industries/ai-receptionist-for-law-firms",
+  "/industries/ai-receptionist-for-accounting-firms",
+  "/industries/ai-receptionist-for-estate-agents",
+  "/industries/ai-receptionist-for-veterinary-clinics",
+  "/industries/ai-receptionist-for-private-healthcare",
+  "/industries/ai-receptionist-for-restaurants-and-hospitality"
+];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [services, posts] = await Promise.all([getServices(), getPosts()]);
