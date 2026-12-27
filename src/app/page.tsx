@@ -37,7 +37,7 @@ export default async function HomePage() {
         <div className="mx-auto max-w-6xl">
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
             <h2 id="industry-guides-title" className="text-3xl font-semibold tracking-tight text-[#0b1935] sm:text-4xl">AI solutions in practice</h2>
-            <Link href="/blog" className="font-semibold text-[#1269b9] underline-offset-4 hover:underline">Explore all resources →</Link>
+            <div className="flex flex-wrap items-center gap-5"><Link href="/industries" className="font-semibold text-[#1269b9] underline-offset-4 hover:underline">AI receptionists by industry →</Link><Link href="/blog" className="font-semibold text-[#1269b9] underline-offset-4 hover:underline">Explore all resources →</Link></div>
           </div>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {guides.map((guide) => (
